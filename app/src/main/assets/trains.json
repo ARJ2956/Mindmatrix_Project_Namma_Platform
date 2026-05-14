@@ -1,0 +1,26 @@
+[
+  {
+    "trainName": "ಬೆಂಗಳೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್ (Bengaluru Express)",
+    "trainNumber": "12610",
+    "platform": "2",
+    "time": "10:30 AM",
+    "coaches": ["Engine", "General", "Ladies", "S1", "S2", "S3", "S4", "General"],
+    "announcement": "ಗಮನಿಸಿ, ಬೆಂಗಳೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಎರಡು ಕ್ಕೆ ಬರುತ್ತಿದೆ."
+  },
+  {
+    "trainName": "ಮೈಸೂರು ಪ್ಯಾಸೆಂಜರ್ (Mysuru Passenger)",
+    "trainNumber": "56231",
+    "platform": "1",
+    "time": "11:15 AM",
+    "coaches": ["Engine", "General", "General", "Ladies", "S1", "S2", "General"],
+    "announcement": "ಗಮನಿಸಿ, ಮೈಸೂರು ಪ್ಯಾಸೆಂಜರ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಒಂದು ಕ್ಕೆ ಬರುತ್ತಿದೆ."
+  },
+  {
+    "trainName": "ಹುಬ್ಬಳ್ಳಿ ಸೂಪರ್‌ಫಾಸ್ಟ್ (Hubballi Superfast)",
+    "trainNumber": "22691",
+    "platform": "3",
+    "time": "12:00 PM",
+    "coaches": ["Engine", "General", "S1", "S2", "S3", "S4", "S5", "S6", "General"],
+    "announcement": "ಗಮನಿಸಿ, ಹುಬ್ಬಳ್ಳಿ ಸೂಪರ್‌ಫಾಸ್ಟ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಮೂರು ಕ್ಕೆ ಬರುತ್ತಿದೆ."
+  }
+]
